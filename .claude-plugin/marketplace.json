@@ -1,0 +1,5 @@
+{
+  "name": "matrix-theme",
+  "owner": { "name": "Nicholas James Dellinger" },
+  "plugins": [{ "name": "matrix", "source": "./" }]
+}
