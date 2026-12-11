@@ -27,3 +27,7 @@ In the desktop app, where `/plugin` does not run, use the shell command above. A
 ## Tuning
 
 Colors, rain speed and density live in `hooks/register.tsx`: `COLUMNS` and `ROWS` set the rain, the `animation-duration` range sets its speed, the `style` block sets text size, and the `makeColors` block sets the palette.
+
+## License
+
+MIT License, Copyright (c) 2026 Nicholas James Dellinger. See [LICENSE](LICENSE).
