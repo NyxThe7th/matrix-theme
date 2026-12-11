@@ -75,8 +75,8 @@ const GROUND: ThemeSetArgs = {
 }
 
 const STYLE: ThemeSetArgs['style'] = {
-  Text: { fontFamily: ['mono'], fontSize: 14, lineHeight: 22 },
-  Heading: { fontFamily: ['mono'], color: '#00ff41' },
+  Text: { fontFamily: ['mono'], fontSize: 19, lineHeight: 30 },
+  Heading: { fontFamily: ['mono'], fontSize: 24, lineHeight: 34, color: '#00ff41' },
   UserMessage: {
     color: '#c9ffd8',
     backgroundColor: '#04190c',
